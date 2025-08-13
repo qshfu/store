@@ -1,0 +1,15 @@
+{
+  "name": "@k3000/store",
+  "version": "1.6.0",
+  "description": "storage",
+  "main": "generator.mjs",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "store",
+    "storage"
+  ],
+  "author": "qshfu",
+  "license": "ISC"
+}
